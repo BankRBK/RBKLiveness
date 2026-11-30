@@ -3404,15 +3404,12 @@
             "mangledName": "$s14RBKLivenessKit0A14ViewControllerC14isSoundEnabledSbvp",
             "moduleName": "RBKLivenessKit",
             "declAttributes": [
-              "HasInitialValue",
               "Preconcurrency",
               "Custom",
-              "HasStorage",
               "AccessControl",
               "ObjC",
               "RawDocComment"
             ],
-            "hasStorage": true,
             "accessors": [
               {
                 "kind": "Accessor",
@@ -3430,7 +3427,6 @@
                 "usr": "c:@M@RBKLivenessKit@objc(cs)RBKLivenessViewController(im)isSoundEnabled",
                 "mangledName": "$s14RBKLivenessKit0A14ViewControllerC14isSoundEnabledSbvg",
                 "moduleName": "RBKLivenessKit",
-                "implicit": true,
                 "declAttributes": [
                   "ObjC"
                 ],
@@ -3457,7 +3453,6 @@
                 "usr": "c:@M@RBKLivenessKit@objc(cs)RBKLivenessViewController(im)setIsSoundEnabled:",
                 "mangledName": "$s14RBKLivenessKit0A14ViewControllerC14isSoundEnabledSbvs",
                 "moduleName": "RBKLivenessKit",
-                "implicit": true,
                 "declAttributes": [
                   "ObjC"
                 ],
@@ -3478,6 +3473,101 @@
                 "usr": "s:14RBKLivenessKit0A14ViewControllerC14isSoundEnabledSbvM",
                 "mangledName": "$s14RBKLivenessKit0A14ViewControllerC14isSoundEnabledSbvM",
                 "moduleName": "RBKLivenessKit",
+                "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isSoundEnabled",
+            "printedName": "isSoundEnabled",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@RBKLivenessKit@objc(cs)RBKLivenessViewController(cpy)isSoundEnabled",
+            "mangledName": "$s14RBKLivenessKit0A14ViewControllerC14isSoundEnabledSbvpZ",
+            "moduleName": "RBKLivenessKit",
+            "static": true,
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "AccessControl",
+              "ObjC",
+              "RawDocComment"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@RBKLivenessKit@objc(cs)RBKLivenessViewController(cm)isSoundEnabled",
+                "mangledName": "$s14RBKLivenessKit0A14ViewControllerC14isSoundEnabledSbvgZ",
+                "moduleName": "RBKLivenessKit",
+                "static": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@RBKLivenessKit@objc(cs)RBKLivenessViewController(cm)setIsSoundEnabled:",
+                "mangledName": "$s14RBKLivenessKit0A14ViewControllerC14isSoundEnabledSbvsZ",
+                "moduleName": "RBKLivenessKit",
+                "static": true,
+                "declAttributes": [
+                  "ObjC"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:14RBKLivenessKit0A14ViewControllerC14isSoundEnabledSbvMZ",
+                "mangledName": "$s14RBKLivenessKit0A14ViewControllerC14isSoundEnabledSbvMZ",
+                "moduleName": "RBKLivenessKit",
+                "static": true,
                 "implicit": true,
                 "accessorKind": "_modify"
               }
@@ -4538,6 +4628,26 @@
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
+        "moduleName": "RBKLivenessKit",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "RBKLivenessKit",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
         "moduleName": "RBKLivenessKit"
       },
       {
@@ -4566,1211 +4676,1218 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Camera\/RBKLivenessAlert.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Camera\/RBKLivenessAlert.swift",
       "kind": "IntegerLiteral",
       "offset": 176,
       "length": 10,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Camera\/RBKLivenessAlert.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Camera\/RBKLivenessAlert.swift",
       "kind": "IntegerLiteral",
       "offset": 196,
       "length": 20,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Camera\/RBKLivenessAlert.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Camera\/RBKLivenessAlert.swift",
       "kind": "IntegerLiteral",
       "offset": 226,
       "length": 15,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/ArrowsView.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/ArrowsView.swift",
       "kind": "IntegerLiteral",
       "offset": 148,
       "length": 1,
       "value": "6"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/ArrowsView.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/ArrowsView.swift",
       "kind": "IntegerLiteral",
       "offset": 341,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Camera\/RBKLivenessCameraController.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Camera\/RBKLivenessCameraController.swift",
       "kind": "FloatLiteral",
       "offset": 447,
       "length": 4,
       "value": "0.55"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Camera\/RBKLivenessCameraController.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Camera\/RBKLivenessCameraController.swift",
       "kind": "FloatLiteral",
       "offset": 507,
       "length": 4,
       "value": "0.95"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Camera\/RBKLivenessCameraController.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Camera\/RBKLivenessCameraController.swift",
       "kind": "IntegerLiteral",
       "offset": 724,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Camera\/RBKLivenessCameraController.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Camera\/RBKLivenessCameraController.swift",
       "kind": "BooleanLiteral",
       "offset": 813,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Camera\/RBKLivenessCameraController.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Camera\/RBKLivenessCameraController.swift",
       "kind": "IntegerLiteral",
       "offset": 929,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Camera\/RBKLivenessCameraController.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Camera\/RBKLivenessCameraController.swift",
       "kind": "IntegerLiteral",
       "offset": 960,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Camera\/RBKLivenessCameraController.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Camera\/RBKLivenessCameraController.swift",
       "kind": "IntegerLiteral",
       "offset": 992,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Camera\/RBKLivenessCameraController.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Camera\/RBKLivenessCameraController.swift",
       "kind": "BooleanLiteral",
       "offset": 1101,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Camera\/RBKLivenessCameraController.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Camera\/RBKLivenessCameraController.swift",
       "kind": "Dictionary",
       "offset": 1168,
       "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Camera\/RBKLivenessCameraController.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Camera\/RBKLivenessCameraController.swift",
       "kind": "IntegerLiteral",
       "offset": 1218,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Camera\/RBKLivenessCameraController.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Camera\/RBKLivenessCameraController.swift",
       "kind": "BooleanLiteral",
       "offset": 1257,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Camera\/RBKLivenessCameraController.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Camera\/RBKLivenessCameraController.swift",
       "kind": "BooleanLiteral",
       "offset": 1596,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Camera\/RBKLivenessManager.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Camera\/RBKLivenessManager.swift",
       "kind": "FloatLiteral",
       "offset": 288,
       "length": 3,
       "value": "0.5"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Utils\/RBKLivenessApplication.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Utils\/RBKLivenessApplication.swift",
       "kind": "BooleanLiteral",
       "offset": 148,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Utils\/RBKLivenessVoicePlayer.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Utils\/RBKLivenessVoicePlayer.swift",
       "kind": "StringLiteral",
       "offset": 1326,
       "length": 11,
       "value": "\"turn_left\""
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Utils\/RBKLivenessVoicePlayer.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Utils\/RBKLivenessVoicePlayer.swift",
       "kind": "StringLiteral",
       "offset": 1359,
       "length": 12,
       "value": "\"turn_right\""
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Utils\/RBKLivenessVoicePlayer.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Utils\/RBKLivenessVoicePlayer.swift",
       "kind": "StringLiteral",
       "offset": 1408,
       "length": 12,
       "value": "\"open_mouth\""
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Utils\/RBKLivenessVoicePlayer.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Utils\/RBKLivenessVoicePlayer.swift",
       "kind": "StringLiteral",
       "offset": 1444,
       "length": 15,
       "value": "\"face_in_frame\""
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Utils\/RBKLivenessVoicePlayer.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Utils\/RBKLivenessVoicePlayer.swift",
       "kind": "StringLiteral",
       "offset": 1482,
       "length": 13,
       "value": "\"move_closer\""
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Utils\/RBKLivenessVoicePlayer.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Utils\/RBKLivenessVoicePlayer.swift",
       "kind": "StringLiteral",
       "offset": 1520,
       "length": 16,
       "value": "\"back_to_center\""
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Utils\/RBKLivenessVoicePlayer.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Utils\/RBKLivenessVoicePlayer.swift",
       "kind": "BooleanLiteral",
       "offset": 2906,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Utils\/RBKLivenessVoicePlayer.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Utils\/RBKLivenessVoicePlayer.swift",
       "kind": "BooleanLiteral",
       "offset": 2949,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Camera\/RBKLivenessAction.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Camera\/RBKLivenessAction.swift",
       "kind": "IntegerLiteral",
       "offset": 190,
       "length": 8,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Camera\/RBKLivenessAction.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Camera\/RBKLivenessAction.swift",
       "kind": "IntegerLiteral",
       "offset": 208,
       "length": 9,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Camera\/RBKLivenessAction.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Camera\/RBKLivenessAction.swift",
       "kind": "IntegerLiteral",
       "offset": 227,
       "length": 8,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Camera\/RBKLivenessAction.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Camera\/RBKLivenessAction.swift",
       "kind": "IntegerLiteral",
       "offset": 245,
       "length": 9,
       "value": "4"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Camera\/RBKLivenessAction.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Camera\/RBKLivenessAction.swift",
       "kind": "IntegerLiteral",
       "offset": 264,
       "length": 5,
       "value": "5"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Camera\/RBKLivenessAction.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Camera\/RBKLivenessAction.swift",
       "kind": "IntegerLiteral",
       "offset": 279,
       "length": 9,
       "value": "6"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Camera\/RBKLivenessAction.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Camera\/RBKLivenessAction.swift",
       "kind": "IntegerLiteral",
       "offset": 298,
       "length": 7,
       "value": "7"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Camera\/RBKLivenessAction.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Camera\/RBKLivenessAction.swift",
       "kind": "IntegerLiteral",
       "offset": 315,
       "length": 10,
       "value": "8"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 1048,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 1097,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
       "kind": "BooleanLiteral",
       "offset": 1138,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 2044,
+      "offset": 2123,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 2216,
+      "offset": 2295,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 2498,
+      "offset": 2577,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 2543,
+      "offset": 2622,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 2591,
+      "offset": 2670,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 2854,
+      "offset": 2933,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 3228,
-      "length": 4,
-      "value": "true"
-    },
-    {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
-      "kind": "BooleanLiteral",
-      "offset": 3593,
+      "offset": 4133,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 24185,
+      "offset": 25633,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 38867,
+      "offset": 40684,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 38903,
+      "offset": 40720,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/RBKLivenessViewController.swift",
       "kind": "IntegerLiteral",
-      "offset": 38932,
+      "offset": 40749,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "FloatLiteral",
       "offset": 124,
       "length": 4,
       "value": "0.54"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "FloatLiteral",
       "offset": 202,
       "length": 4,
       "value": "0.82"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 253,
       "length": 3,
       "value": "250"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 259,
       "length": 3,
       "value": "255"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 271,
       "length": 3,
       "value": "251"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 277,
       "length": 3,
       "value": "255"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 288,
       "length": 3,
       "value": "251"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 294,
       "length": 3,
       "value": "255"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 306,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 361,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 366,
       "length": 3,
       "value": "255"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 378,
       "length": 2,
       "value": "31"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 383,
       "length": 3,
       "value": "255"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 394,
       "length": 2,
       "value": "31"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 399,
       "length": 3,
       "value": "255"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 411,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 454,
       "length": 2,
       "value": "30"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 459,
       "length": 3,
       "value": "255"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 471,
       "length": 3,
       "value": "196"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 477,
       "length": 3,
       "value": "255"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 488,
       "length": 3,
       "value": "196"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 494,
       "length": 3,
       "value": "255"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 506,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 551,
       "length": 2,
       "value": "68"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 556,
       "length": 3,
       "value": "255"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 568,
       "length": 3,
       "value": "184"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 574,
       "length": 3,
       "value": "255"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 585,
       "length": 3,
       "value": "126"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 591,
       "length": 3,
       "value": "255"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 603,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 646,
       "length": 3,
       "value": "240"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 652,
       "length": 3,
       "value": "255"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 664,
       "length": 2,
       "value": "68"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 669,
       "length": 3,
       "value": "255"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 680,
       "length": 2,
       "value": "56"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 685,
       "length": 3,
       "value": "255"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 697,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 865,
       "length": 3,
       "value": "227"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 871,
       "length": 3,
       "value": "255"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 883,
       "length": 2,
       "value": "86"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 888,
       "length": 3,
       "value": "255"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 899,
       "length": 2,
       "value": "86"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 904,
       "length": 3,
       "value": "255"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 916,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 1024,
       "length": 3,
       "value": "168"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 1030,
       "length": 3,
       "value": "255"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 1042,
       "length": 3,
       "value": "173"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 1048,
       "length": 3,
       "value": "255"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 1059,
       "length": 3,
       "value": "178"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 1065,
       "length": 3,
       "value": "255"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 1077,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 1178,
       "length": 2,
       "value": "93"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 1183,
       "length": 3,
       "value": "255"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 1195,
       "length": 2,
       "value": "95"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 1200,
       "length": 3,
       "value": "255"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 1211,
       "length": 2,
       "value": "95"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 1216,
       "length": 3,
       "value": "255"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 1228,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 1284,
       "length": 3,
       "value": "236"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 1290,
       "length": 3,
       "value": "255"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 1302,
       "length": 3,
       "value": "237"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 1308,
       "length": 3,
       "value": "255"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 1319,
       "length": 3,
       "value": "239"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 1325,
       "length": 3,
       "value": "255"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 1337,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 1394,
       "length": 3,
       "value": "189"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 1400,
       "length": 3,
       "value": "255"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 1412,
       "length": 1,
       "value": "1"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 1559,
       "length": 2,
       "value": "28"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 1634,
       "length": 2,
       "value": "16"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 1713,
       "length": 2,
       "value": "15"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 1790,
       "length": 2,
       "value": "15"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 2412,
       "length": 2,
       "value": "12"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 2453,
       "length": 2,
       "value": "24"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 2500,
       "length": 2,
       "value": "54"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 2545,
       "length": 2,
       "value": "44"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 2589,
       "length": 2,
       "value": "40"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 2636,
       "length": 2,
       "value": "48"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 2681,
       "length": 3,
       "value": "130"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 2726,
       "length": 2,
       "value": "48"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 2774,
       "length": 2,
       "value": "52"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 2828,
       "length": 2,
       "value": "12"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 2878,
       "length": 2,
       "value": "24"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 2933,
       "length": 1,
       "value": "2"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 2988,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "FloatLiteral",
       "offset": 3048,
       "length": 3,
       "value": "1.5"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "FloatLiteral",
       "offset": 3110,
       "length": 3,
       "value": "0.7"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 3159,
       "length": 2,
       "value": "63"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 3208,
       "length": 2,
       "value": "86"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 3256,
       "length": 2,
       "value": "60"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 3308,
       "length": 2,
       "value": "42"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 3362,
       "length": 1,
       "value": "8"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 3413,
       "length": 2,
       "value": "12"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 3479,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 3492,
       "length": 2,
       "value": "12"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 3504,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 3518,
       "length": 2,
       "value": "12"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 3593,
       "length": 3,
       "value": "260"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 3643,
       "length": 3,
       "value": "370"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 3687,
       "length": 2,
       "value": "46"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 3734,
       "length": 1,
       "value": "6"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "FloatLiteral",
       "offset": 3779,
       "length": 4,
       "value": "0.34"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 4000,
       "length": 1,
       "value": "4"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "FloatLiteral",
       "offset": 4078,
       "length": 8,
       "value": "3.188758"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "IntegerLiteral",
       "offset": 4186,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "FloatLiteral",
       "offset": 4246,
       "length": 6,
       "value": "0.1568"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "FloatLiteral",
       "offset": 4304,
       "length": 7,
       "value": "0.64869"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "FloatLiteral",
       "offset": 4364,
       "length": 7,
       "value": "0.64869"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "FloatLiteral",
       "offset": 4422,
       "length": 7,
       "value": "0.90527"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "FloatLiteral",
       "offset": 4476,
       "length": 6,
       "value": "0.7205"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessDesignTokens.swift",
       "kind": "FloatLiteral",
       "offset": 4539,
       "length": 3,
       "value": "0.6"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessCameraOverlayView.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessCameraOverlayView.swift",
       "kind": "IntegerLiteral",
       "offset": 184,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessCameraOverlayView.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessCameraOverlayView.swift",
       "kind": "IntegerLiteral",
       "offset": 188,
       "length": 1,
       "value": "4"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessCameraOverlayView.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessCameraOverlayView.swift",
       "kind": "IntegerLiteral",
       "offset": 256,
       "length": 1,
       "value": "0"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessCameraOverlayView.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessCameraOverlayView.swift",
       "kind": "IntegerLiteral",
       "offset": 260,
       "length": 1,
       "value": "4"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessCameraOverlayView.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessCameraOverlayView.swift",
       "kind": "BooleanLiteral",
       "offset": 472,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/ios\/liveness\/RBKLiveness\/Design\/RBKLivenessCameraOverlayView.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessCameraOverlayView.swift",
       "kind": "BooleanLiteral",
       "offset": 510,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/rbkuser\/Library\/Developer\/Xcode\/DerivedData\/RBKLiveness-ghrblflvmzeyujdlzefvtsjkvxcj\/Build\/Intermediates.noindex\/DependentBuilds\/RBKLiveness.build\/Release-iphoneos\/RBKLivenessKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Utils\/RBKLivenessSoundPreference.swift",
+      "kind": "StringLiteral",
+      "offset": 266,
+      "length": 31,
+      "value": "\"RBKLivenessKit.isSoundEnabled\""
+    },
+    {
+      "filePath": "\/Users\/rbkuser\/builds\/B4J7zc2eN\/0\/mobile\/ios\/libs\/liveness\/RBKLiveness\/Design\/RBKLivenessSoundButton.swift",
+      "kind": "BooleanLiteral",
+      "offset": 187,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/rbkuser\/Library\/Developer\/Xcode\/DerivedData\/RBKLiveness-giomdaqnopcfyndvmkmwmpfqqhsr\/Build\/Intermediates.noindex\/DependentBuilds\/RBKLiveness.build\/Release-iphoneos\/RBKLivenessKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 757,
       "length": 24,
       "value": "\"livenessAlertArrowLeft\""
     },
     {
-      "filePath": "\/Users\/rbkuser\/Library\/Developer\/Xcode\/DerivedData\/RBKLiveness-ghrblflvmzeyujdlzefvtsjkvxcj\/Build\/Intermediates.noindex\/DependentBuilds\/RBKLiveness.build\/Release-iphoneos\/RBKLivenessKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/rbkuser\/Library\/Developer\/Xcode\/DerivedData\/RBKLiveness-giomdaqnopcfyndvmkmwmpfqqhsr\/Build\/Intermediates.noindex\/DependentBuilds\/RBKLiveness.build\/Release-iphoneos\/RBKLivenessKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 937,
       "length": 25,
       "value": "\"livenessAlertArrowRight\""
     },
     {
-      "filePath": "\/Users\/rbkuser\/Library\/Developer\/Xcode\/DerivedData\/RBKLiveness-ghrblflvmzeyujdlzefvtsjkvxcj\/Build\/Intermediates.noindex\/DependentBuilds\/RBKLiveness.build\/Release-iphoneos\/RBKLivenessKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/rbkuser\/Library\/Developer\/Xcode\/DerivedData\/RBKLiveness-giomdaqnopcfyndvmkmwmpfqqhsr\/Build\/Intermediates.noindex\/DependentBuilds\/RBKLiveness.build\/Release-iphoneos\/RBKLivenessKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1098,
       "length": 15,
       "value": "\"livenessArrow\""
     },
     {
-      "filePath": "\/Users\/rbkuser\/Library\/Developer\/Xcode\/DerivedData\/RBKLiveness-ghrblflvmzeyujdlzefvtsjkvxcj\/Build\/Intermediates.noindex\/DependentBuilds\/RBKLiveness.build\/Release-iphoneos\/RBKLivenessKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/rbkuser\/Library\/Developer\/Xcode\/DerivedData\/RBKLiveness-giomdaqnopcfyndvmkmwmpfqqhsr\/Build\/Intermediates.noindex\/DependentBuilds\/RBKLiveness.build\/Release-iphoneos\/RBKLivenessKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1249,
       "length": 15,
       "value": "\"livenessCheck\""
     },
     {
-      "filePath": "\/Users\/rbkuser\/Library\/Developer\/Xcode\/DerivedData\/RBKLiveness-ghrblflvmzeyujdlzefvtsjkvxcj\/Build\/Intermediates.noindex\/DependentBuilds\/RBKLiveness.build\/Release-iphoneos\/RBKLivenessKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/rbkuser\/Library\/Developer\/Xcode\/DerivedData\/RBKLiveness-giomdaqnopcfyndvmkmwmpfqqhsr\/Build\/Intermediates.noindex\/DependentBuilds\/RBKLiveness.build\/Release-iphoneos\/RBKLivenessKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1400,
       "length": 15,
       "value": "\"livenessFaces\""
     },
     {
-      "filePath": "\/Users\/rbkuser\/Library\/Developer\/Xcode\/DerivedData\/RBKLiveness-ghrblflvmzeyujdlzefvtsjkvxcj\/Build\/Intermediates.noindex\/DependentBuilds\/RBKLiveness.build\/Release-iphoneos\/RBKLivenessKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "filePath": "\/Users\/rbkuser\/Library\/Developer\/Xcode\/DerivedData\/RBKLiveness-giomdaqnopcfyndvmkmwmpfqqhsr\/Build\/Intermediates.noindex\/DependentBuilds\/RBKLiveness.build\/Release-iphoneos\/RBKLivenessKit.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
       "offset": 1553,
       "length": 16,

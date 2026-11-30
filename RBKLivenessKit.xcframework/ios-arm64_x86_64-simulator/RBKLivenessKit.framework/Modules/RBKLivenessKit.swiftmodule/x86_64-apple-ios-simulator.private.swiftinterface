@@ -115,6 +115,10 @@ extension RBKLivenessKit::RBKLivenessDelegate {
     @objc get
     @objc set
   }
+  @objc @_Concurrency::MainActor @preconcurrency public class var isSoundEnabled: Swift::Bool {
+    @objc get
+    @objc set
+  }
   @objc @_Concurrency::MainActor @preconcurrency public var titleColor: UIKit::UIColor
   @objc @_Concurrency::MainActor @preconcurrency public var loadingText: Swift::String?
   @_Concurrency::MainActor @preconcurrency public var actions: [RBKLivenessKit::RBKLivenessAction] {

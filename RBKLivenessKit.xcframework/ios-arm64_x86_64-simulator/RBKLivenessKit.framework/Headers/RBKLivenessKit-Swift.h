@@ -473,8 +473,14 @@ SWIFT_CLASS("_TtC14RBKLivenessKit25RBKLivenessViewController")
 @property (nonatomic) BOOL shouldSetMaxBrightness;
 /// Логотип внизу экрана. nil — без логотипа.
 @property (nonatomic, strong) UIImage * _Nullable logoImage;
-/// Голосовые подсказки. Основное приложение задаёт это до камеры, с экрана инструкции.
+/// Voice prompts on or off. The value is persisted across launches and shared with the
+/// class property of the same name.
 @property (nonatomic) BOOL isSoundEnabled;
+/// Persisted voice prompt preference, shared by all instances. It applies to screens created
+/// afterwards; to change a screen that is already open, use the instance property.
+SWIFT_CLASS_PROPERTY(@property (nonatomic, class) BOOL isSoundEnabled;)
++ (BOOL)isSoundEnabled SWIFT_WARN_UNUSED_RESULT;
++ (void)setIsSoundEnabled:(BOOL)newValue;
 @property (nonatomic, strong) UIColor * _Nonnull titleColor;
 @property (nonatomic, copy) NSString * _Nullable loadingText;
 - (nonnull instancetype)initWithIsRecordingEnabled:(BOOL)isRecordingEnabled OBJC_DESIGNATED_INITIALIZER;
@@ -978,8 +984,14 @@ SWIFT_CLASS("_TtC14RBKLivenessKit25RBKLivenessViewController")
 @property (nonatomic) BOOL shouldSetMaxBrightness;
 /// Логотип внизу экрана. nil — без логотипа.
 @property (nonatomic, strong) UIImage * _Nullable logoImage;
-/// Голосовые подсказки. Основное приложение задаёт это до камеры, с экрана инструкции.
+/// Voice prompts on or off. The value is persisted across launches and shared with the
+/// class property of the same name.
 @property (nonatomic) BOOL isSoundEnabled;
+/// Persisted voice prompt preference, shared by all instances. It applies to screens created
+/// afterwards; to change a screen that is already open, use the instance property.
+SWIFT_CLASS_PROPERTY(@property (nonatomic, class) BOOL isSoundEnabled;)
++ (BOOL)isSoundEnabled SWIFT_WARN_UNUSED_RESULT;
++ (void)setIsSoundEnabled:(BOOL)newValue;
 @property (nonatomic, strong) UIColor * _Nonnull titleColor;
 @property (nonatomic, copy) NSString * _Nullable loadingText;
 - (nonnull instancetype)initWithIsRecordingEnabled:(BOOL)isRecordingEnabled OBJC_DESIGNATED_INITIALIZER;

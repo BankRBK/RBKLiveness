@@ -110,7 +110,7 @@
 		</data>
 		<key>Headers/RBKLivenessKit-Swift.h</key>
 		<data>
-		UqVJVeb6EEnH0mNyYDJgWueIGY8=
+		jBTRPZE/CYH/GEwi2LK/6cKPpmY=
 		</data>
 		<key>Headers/RBKLivenessKit.h</key>
 		<data>
@@ -122,23 +122,23 @@
 		</data>
 		<key>Modules/RBKLivenessKit.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		qaUJGSbq21fwiWTj8TUe02mZXng=
+		/0JPnT9gVBUI8crWoGiquemjghc=
 		</data>
 		<key>Modules/RBKLivenessKit.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		C0S/kudCaQKojB0yXh2Z7yLSR4g=
+		dZX62Ab00YoWe3UHjFjTUQFiGFw=
 		</data>
 		<key>Modules/RBKLivenessKit.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		gR0lEghiNgcbwqnLbenbbikstsw=
+		w07gWNRIvYpvzzT4zbkFoaU+HHk=
 		</data>
 		<key>Modules/RBKLivenessKit.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		C0S/kudCaQKojB0yXh2Z7yLSR4g=
+		dZX62Ab00YoWe3UHjFjTUQFiGFw=
 		</data>
 		<key>Modules/RBKLivenessKit.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		FADhq5i7jxeOznSskEJl9omGNRU=
+		7KBEnblxSZqbjGx/MaJtS53/hcM=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -437,7 +437,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			p4bTJyikMFCfYo19iK27prDo7UOb09SjYVdhVdXxVoA=
+			L2hlSrWOhBQo6ea4QOvcENk41CntQ4zO+ynj5NN8Vxo=
 			</data>
 		</dict>
 		<key>Headers/RBKLivenessKit.h</key>
@@ -451,35 +451,35 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			rUJvk7K65C7Dt4glg95TFhqo4vfVJEJIp/YYaWs+lSs=
+			dC7LYM1YR4+P7f7HYlqugdxnRYQkcIn8uZtrXgaWucc=
 			</data>
 		</dict>
 		<key>Modules/RBKLivenessKit.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GqmkEhF5tscLrnoRvLNSpl4/ACv7+ZVegqkbS8LfJnk=
+			M9p5TEcqP2jYKWEKDXbMNMhgBdBFDoSiqaeTJnCikGk=
 			</data>
 		</dict>
 		<key>Modules/RBKLivenessKit.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			v3SkNHlNhZ8FI9hOkTPqBP7/RJ9bXFspgXEyhKoDAxM=
+			qsx9l1fijmKKEhZHcFbvl8cPBVeSby6WonAtlVgsJQo=
 			</data>
 		</dict>
 		<key>Modules/RBKLivenessKit.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			GqmkEhF5tscLrnoRvLNSpl4/ACv7+ZVegqkbS8LfJnk=
+			M9p5TEcqP2jYKWEKDXbMNMhgBdBFDoSiqaeTJnCikGk=
 			</data>
 		</dict>
 		<key>Modules/RBKLivenessKit.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			YvMvupDtxRFu7N6gIqiIimnbudB5OwDbv9KGThRgxOs=
+			eLUxo+Id95I2MlfENINwS8t2RhgzcdQDDCKC6v9vEoI=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
