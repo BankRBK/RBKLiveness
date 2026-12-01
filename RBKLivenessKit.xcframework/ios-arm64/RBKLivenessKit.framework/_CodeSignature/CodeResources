@@ -122,7 +122,7 @@
 		</data>
 		<key>Modules/RBKLivenessKit.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		/0JPnT9gVBUI8crWoGiquemjghc=
+		1Mjgm93dxDxQJkV61/dzr9lmQfA=
 		</data>
 		<key>Modules/RBKLivenessKit.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
@@ -138,7 +138,7 @@
 		</data>
 		<key>Modules/RBKLivenessKit.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		7KBEnblxSZqbjGx/MaJtS53/hcM=
+		C/oNCCYZYbPfNRDk7qQ83gKBHjQ=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -451,7 +451,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			dC7LYM1YR4+P7f7HYlqugdxnRYQkcIn8uZtrXgaWucc=
+			OQcMjNq16PftyxhxGqCSsCVZycfTDtAJY7VugY7BMT0=
 			</data>
 		</dict>
 		<key>Modules/RBKLivenessKit.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
@@ -479,7 +479,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			eLUxo+Id95I2MlfENINwS8t2RhgzcdQDDCKC6v9vEoI=
+			OQ+Vx5/l8H8w54G0WposX9VpPwCmyqpT/vv923UKTLg=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
