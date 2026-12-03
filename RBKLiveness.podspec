@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name = 'RBKLiveness'
-  s.version = '2.5.1'
+  s.version = '2.6.0'
   s.summary = 'RBKLiveness'
   s.homepage = 'https://github.com/BankRBK/RBKLiveness'
   s.authors = 'BankRBK'

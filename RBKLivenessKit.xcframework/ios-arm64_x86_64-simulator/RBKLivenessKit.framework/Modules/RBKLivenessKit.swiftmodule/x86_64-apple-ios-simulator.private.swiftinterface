@@ -72,6 +72,7 @@ extension RBKLivenessKit::RBKLivenessDataSource {
   @objc func liveness(didRecordVideoTo url: Foundation::URL)
   @objc func livenessDidSucceed()
   @objc func livenessDidLaunchedOnSimulator()
+  @available(*, deprecated, message: "The screen has no close control and never calls this method.")
   @objc optional func livenessDidRequestClose()
   @objc optional func liveness(_ controller: RBKLivenessKit::RBKLivenessViewController, didChangeSoundEnabled isEnabled: Swift::Bool)
   @objc optional func liveness(_ controller: RBKLivenessKit::RBKLivenessViewController, didChangeSnackbarVisible isVisible: Swift::Bool)
@@ -121,6 +122,8 @@ extension RBKLivenessKit::RBKLivenessDelegate {
   }
   @objc @_Concurrency::MainActor @preconcurrency public var titleColor: UIKit::UIColor
   @objc @_Concurrency::MainActor @preconcurrency public var loadingText: Swift::String?
+  @available(*, deprecated, message: "The ring around the scan area is the loader now; this color has no effect.")
+  @objc @_Concurrency::MainActor @preconcurrency public var activityIndicatorColor: UIKit::UIColor
   @_Concurrency::MainActor @preconcurrency public var actions: [RBKLivenessKit::RBKLivenessAction] {
     get
     set
@@ -142,10 +145,6 @@ extension RBKLivenessKit::RBKLivenessViewController {
     @objc set
   }
   @objc @_Concurrency::MainActor @preconcurrency dynamic public var descriptionColor: UIKit::UIColor {
-    @objc get
-    @objc set
-  }
-  @objc @_Concurrency::MainActor @preconcurrency dynamic public var activityIndicatorColor: UIKit::UIColor {
     @objc get
     @objc set
   }

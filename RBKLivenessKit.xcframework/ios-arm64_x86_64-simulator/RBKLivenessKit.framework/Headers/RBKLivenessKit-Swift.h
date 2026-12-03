@@ -447,8 +447,8 @@ SWIFT_PROTOCOL("_TtP14RBKLivenessKit19RBKLivenessDelegate_")
 /// Called if launched on simulator or on device which has no front camera
 - (void)livenessDidLaunchedOnSimulator;
 @optional
-/// Called when the user taps the close control.
-- (void)livenessDidRequestClose;
+/// Deprecated: the screen has no close control and never calls this method.
+- (void)livenessDidRequestClose SWIFT_DEPRECATED_MSG("The screen has no close control and never calls this method.");
 /// Called when voice guidance is enabled or disabled.
 - (void)liveness:(RBKLivenessViewController * _Nonnull)controller didChangeSoundEnabled:(BOOL)isEnabled;
 /// Called when the error snackbar appears or disappears.
@@ -483,6 +483,7 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class) BOOL isSoundEnabled;)
 + (void)setIsSoundEnabled:(BOOL)newValue;
 @property (nonatomic, strong) UIColor * _Nonnull titleColor;
 @property (nonatomic, copy) NSString * _Nullable loadingText;
+@property (nonatomic, strong) UIColor * _Nonnull activityIndicatorColor SWIFT_DEPRECATED_MSG("The ring around the scan area is the loader now; this color has no effect.");
 - (nonnull instancetype)initWithIsRecordingEnabled:(BOOL)isRecordingEnabled OBJC_DESIGNATED_INITIALIZER;
 - (void)viewDidLoad;
 - (void)viewDidLayoutSubviews;
@@ -497,7 +498,6 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class) BOOL isSoundEnabled;)
 @property (nonatomic, strong) UIFont * _Nonnull titleFont;
 @property (nonatomic, strong) UIFont * _Nonnull descriptionFont;
 @property (nonatomic, strong) UIColor * _Nonnull descriptionColor;
-@property (nonatomic, strong) UIColor * _Nonnull activityIndicatorColor;
 @property (nonatomic) BOOL isActivityIndicatorLoading;
 @end
 
@@ -958,8 +958,8 @@ SWIFT_PROTOCOL("_TtP14RBKLivenessKit19RBKLivenessDelegate_")
 /// Called if launched on simulator or on device which has no front camera
 - (void)livenessDidLaunchedOnSimulator;
 @optional
-/// Called when the user taps the close control.
-- (void)livenessDidRequestClose;
+/// Deprecated: the screen has no close control and never calls this method.
+- (void)livenessDidRequestClose SWIFT_DEPRECATED_MSG("The screen has no close control and never calls this method.");
 /// Called when voice guidance is enabled or disabled.
 - (void)liveness:(RBKLivenessViewController * _Nonnull)controller didChangeSoundEnabled:(BOOL)isEnabled;
 /// Called when the error snackbar appears or disappears.
@@ -994,6 +994,7 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class) BOOL isSoundEnabled;)
 + (void)setIsSoundEnabled:(BOOL)newValue;
 @property (nonatomic, strong) UIColor * _Nonnull titleColor;
 @property (nonatomic, copy) NSString * _Nullable loadingText;
+@property (nonatomic, strong) UIColor * _Nonnull activityIndicatorColor SWIFT_DEPRECATED_MSG("The ring around the scan area is the loader now; this color has no effect.");
 - (nonnull instancetype)initWithIsRecordingEnabled:(BOOL)isRecordingEnabled OBJC_DESIGNATED_INITIALIZER;
 - (void)viewDidLoad;
 - (void)viewDidLayoutSubviews;
@@ -1008,7 +1009,6 @@ SWIFT_CLASS_PROPERTY(@property (nonatomic, class) BOOL isSoundEnabled;)
 @property (nonatomic, strong) UIFont * _Nonnull titleFont;
 @property (nonatomic, strong) UIFont * _Nonnull descriptionFont;
 @property (nonatomic, strong) UIColor * _Nonnull descriptionColor;
-@property (nonatomic, strong) UIColor * _Nonnull activityIndicatorColor;
 @property (nonatomic) BOOL isActivityIndicatorLoading;
 @end
 
